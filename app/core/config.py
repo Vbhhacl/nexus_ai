@@ -16,6 +16,13 @@ class Settings(BaseSettings):
         env_file_encoding="utf-8",
         extra="ignore"
     )
+    DOCUMENT_STORAGE_DIR: str = "storage/documents"
+    MAX_DOCUMENT_SIZE_MB: int = 10
+    ALLOWED_DOCUMENT_EXTENSIONS: list[str] = [
+        ".pdf",
+        ".docx",
+        ".txt",
+    ]
 
 
 settings = Settings()

@@ -1,11 +1,7 @@
-
 from uuid import UUID
-
 from sqlalchemy import String, Text, ForeignKey
 from sqlalchemy.orm import Mapped, mapped_column, relationship
-
 from app.db.base import Base, UUIDMixin, TimestampMixin
-
 
 class Workspace(Base, UUIDMixin, TimestampMixin):
     __tablename__ = "workspaces"
@@ -41,6 +37,11 @@ class Workspace(Base, UUIDMixin, TimestampMixin):
     memberships: Mapped[list["WorkspaceMember"]] = relationship(
         back_populates="workspace",
         cascade="all, delete-orphan"
+    )
+
+    documents: Mapped[list["KnowledgeDocument"]] = relationship(
+    back_populates="workspace",
+    cascade="all, delete-orphan"
     )
 
     def __repr__(self):

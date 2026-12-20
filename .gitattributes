@@ -1,0 +1,4 @@
+*.pdf binary
+*.docx binary
+*.py text eol=lf
+*.txt text eol=lf

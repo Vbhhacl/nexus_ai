@@ -46,6 +46,9 @@ class User(Base, UUIDMixin, TimestampMixin):
         back_populates="user",
         cascade="all, delete-orphan"
     )
-
+    uploaded_documents: Mapped[list["KnowledgeDocument"]] = relationship(
+        back_populates="uploaded_by",
+        cascade="all, delete-orphan"
+    )
     def __repr__(self):
         return f"<User(id={self.id}, email={self.email})>"

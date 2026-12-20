@@ -1,0 +1,7 @@
+﻿NEXUS AI Knowledge Base Test
+
+NEXUS AI is a multimodal artificial intelligence platform.
+It supports document processing, retrieval augmented generation,
+machine learning, and computer vision.
+
+This document is used to test text extraction.

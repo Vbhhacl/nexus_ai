@@ -1,0 +1,28 @@
+NEXUS AI Knowledge Management Platform
+
+NEXUS AI is an intelligent knowledge management platform
+designed to help users organize, retrieve, and understand
+information from documents.
+
+The platform uses Retrieval-Augmented Generation (RAG)
+to answer questions using relevant information extracted
+from uploaded documents.
+
+Document Processing:
+NEXUS AI supports PDF, DOCX, and TXT file formats.
+Uploaded documents are processed through text extraction,
+intelligent chunking, and embedding generation.
+
+Vector Database:
+The platform uses PostgreSQL with the pgvector extension.
+Text chunks are converted into 384-dimensional embeddings
+using the all-MiniLM-L6-v2 sentence-transformer model.
+
+Workspace Security:
+Users can create workspaces and manage document access.
+Workspace owners and administrators can manage documents,
+while members can upload and view documents.
+
+Future Capabilities:
+NEXUS AI aims to support semantic search, conversational
+document retrieval, computer vision, and machine learning.
