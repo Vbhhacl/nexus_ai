@@ -5,6 +5,11 @@ from sqlalchemy import pool
 
 from alembic import context
 
+from app.db.models.user import User
+from app.db.models.role import Role
+from app.db.models.workspace import Workspace
+from app.db.models.workspace_member import WorkspaceMember
+
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
 config = context.config

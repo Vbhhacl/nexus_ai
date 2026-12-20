@@ -3,6 +3,7 @@ from fastapi import FastAPI
 from app.api.v1.health import router as health_router
 from app.api.v1.auth import router as auth_router
 from app.api.v1.admin import router as admin_router
+from app.api.v1.workspaces import router as workspaces_router
 
 app = FastAPI(
     title="NEXUS AI",
@@ -34,4 +35,10 @@ app.include_router(
     admin_router,
     prefix="/api/v1/admin",
     tags=["Admin"]
+)
+
+app.include_router(
+    workspaces_router,
+    prefix="/api/v1/workspaces",
+    tags=["Workspaces"]
 )

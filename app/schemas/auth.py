@@ -40,7 +40,7 @@ class UserResponse(BaseModel):
     is_verified: bool
     created_at: datetime
     updated_at: datetime
-    
+
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
